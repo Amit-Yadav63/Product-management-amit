@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Product Management System</h1>
+
+<div class="form-container">
+    <input type="text" id="name" placeholder="Product Name">
+    <input type="number" id="price" placeholder="Product Price">
+    <button onclick="addProduct()">Add Product</button>
+    <button onclick="updateProduct()">Update Product</button>
+    <input type="number" id="updateId" placeholder="ID for Update/Delete">
+    <button onclick="deleteProduct()">Delete Product</button>
+</div>
+
+<h2>Product List</h2>
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Price (₹)</th>
+    </tr>
+    </thead>
+    <tbody id="productTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
